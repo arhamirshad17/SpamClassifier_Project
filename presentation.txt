@@ -1,0 +1,15 @@
+Slide 1: Title
+ - Spam Message Classifier
+ - Team: Arham Irshad (BSCS21017) & Talha Rafat (BSCS21104)
+
+Slide 2: System Overview
+ - Dataset: SMS Spam Collection
+ - Model: Multinomial Naive Bayes
+ - Features: CountVectorizer (unigrams), basic cleaning
+ - UI: Gradio
+
+Slide 3: Demo & How to Run
+ - pip install -r requirements.txt
+ - python train.py
+ - python app.py
+ - Demo: show sample ham and spam messages and explain confusion matrix
